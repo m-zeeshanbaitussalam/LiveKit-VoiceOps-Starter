@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "livekit-voiceops-starter"
+version = "1.0.0"
+description = "Config-driven production starter, provider presets, latency telemetry, and offline validator for LiveKit Agents."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Zeeshan" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+livekit = ["livekit-agents[openai,deepgram,cartesia]>=1.0.0", "python-dotenv>=1.0.0"]
+
+[project.scripts]
+voiceops = "voiceops.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

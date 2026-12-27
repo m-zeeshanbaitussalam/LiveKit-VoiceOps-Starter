@@ -1,0 +1,11 @@
+{
+  "name": "Zeeshan Support Voice Agent",
+  "preset": "balanced",
+  "language": "en",
+  "greeting": "Hi! I am your live voice assistant. How can I help you today?",
+  "instructions": "Speak naturally in concise sentences without markdown or emojis. Ask clarifying questions when needed.",
+  "max_turn_latency_ms": 1200,
+  "allow_interruptions": true,
+  "mcp_servers": [],
+  "tags": ["support", "realtime", "starter"]
+}
